@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.11.35303.130
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactWebCoreEF6", "ContactWebCoreEF6\ContactWebCoreEF6.csproj", "{78EEDE09-9AFF-4A94-97B6-5F552E0EE4B8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ContactWebCoreEF6", "ContactWebCoreEF6\ContactWebCoreEF6.csproj", "{78EEDE09-9AFF-4A94-97B6-5F552E0EE4B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactWebModels", "ContactWebModels\ContactWebModels.csproj", "{A03049F0-0043-4E19-81D2-7DE38A21FEFC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{78EEDE09-9AFF-4A94-97B6-5F552E0EE4B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{78EEDE09-9AFF-4A94-97B6-5F552E0EE4B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{78EEDE09-9AFF-4A94-97B6-5F552E0EE4B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
