@@ -7,6 +7,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ContactWebCoreEF6", "Contac
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactWebModels", "ContactWebModels\ContactWebModels.csproj", "{A03049F0-0043-4E19-81D2-7DE38A21FEFC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyContactManagerData", "MyContactManagerData\MyContactManagerData.csproj", "{893361EE-981C-4057-83FE-1DD2E2FD2885}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A03049F0-0043-4E19-81D2-7DE38A21FEFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{893361EE-981C-4057-83FE-1DD2E2FD2885}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{893361EE-981C-4057-83FE-1DD2E2FD2885}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{893361EE-981C-4057-83FE-1DD2E2FD2885}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{893361EE-981C-4057-83FE-1DD2E2FD2885}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
